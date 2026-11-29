@@ -1,7 +1,7 @@
 
 from datetime import datetime, date
 from dateutil.relativedelta import relativedelta
-from bornomala import gregorian_to_bangla
+from bornomala._calendar import gregorian_to_bangla
 import calendar
 
 # English weekday names
